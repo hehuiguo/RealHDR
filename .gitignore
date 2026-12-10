@@ -1,0 +1,32 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Checkpoints, datasets, and run outputs
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+outputs/
+logs/
+wandb/
+checkpoints/
+weights/
+data/
