@@ -14,7 +14,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Venue-AAAI%202027-0052cc?style=for-the-badge" alt="AAAI 2027"/>
-  <img src="https://img.shields.io/badge/arXiv-Coming%20Soon-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv Coming Soon"/>
+  <a href="https://arxiv.org/abs/2612.17201"><img src="https://img.shields.io/badge/arXiv-2612.17201-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv 2612.17201"/></a>
   <img src="https://img.shields.io/badge/Dataset-Coming%20Soon-ff9d00?style=for-the-badge&logo=huggingface&logoColor=white" alt="Dataset Coming Soon"/>
   <img src="https://img.shields.io/badge/Checkpoints-Coming%20Soon-2ea44f?style=for-the-badge" alt="Checkpoints Coming Soon"/>
 </p>
@@ -34,7 +34,7 @@
 
 ## 🚀 Release Plan
 
-- [ ] **Paper**: Release the arXiv preprint (extended version with full supplementary material).
+- [x] **Paper**: Release the [arXiv preprint](https://arxiv.org/abs/2612.17201) (extended version with full supplementary material).
 - [ ] **Inference & Checkpoints**: Release inference code and pretrained **RealHDR** (`RA-DiT` + `SARE`) checkpoints.
 - [ ] **Datasets & Benchmark**: Release **RealDeg-11K** (11,046 training + 1,000 synthetic test pairs) and **RealHDR-Bench** (340 genuinely damaged real-world crops).
 - [ ] **Data Pipeline**: Release **AIGC-RDS** degradation synthesis, quality filtering, ODA, and DPCC scripts.
@@ -56,7 +56,7 @@ If you find **RealHDR**, **RealDeg-11K**, or **RealHDR-Bench** useful for your r
 
 ## 🙏 Acknowledgements
 
-This project builds upon [FLUX.1-dev](https://github.com/black-forest-labs/flux), [CCR-CLIP](https://github.com/FudanVI/FudanOCR/tree/main/image-ids-CTR), and [HisDoc1B](https://github.com/SCUT-DLVCLab/HisDoc1B), and draws clean source pages from collections including M5HisDoc and MTHv2. We also thank the High Performance Computing Platform at South China University of Technology and KlingAI for their support.
+This project builds upon [FLUX.1-dev](https://github.com/black-forest-labs/flux), [CCR-CLIP](https://github.com/FudanVI/FudanOCR/tree/main/image-ids-CTR), and [HisDoc1B](https://github.com/SCUT-DLVCLab/HisDoc1B), and draws clean source pages from collections including [M5HisDoc](https://github.com/HCIILAB/M5HisDoc) and [MTHv2](https://github.com/HCIILAB/MTHv2_Datasets_Release). We also thank the High Performance Computing Platform at South China University of Technology and KlingAI for their support.
 
 ## ✉️ Contact
 
