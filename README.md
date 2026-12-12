@@ -5,7 +5,7 @@
   <strong>Ruixiang Ji</strong><sup>1</sup>,&nbsp;
   <strong>Jiantao Zhang</strong><sup>1</sup>,&nbsp;
   <strong>Cheng Da</strong><sup>2</sup>,&nbsp;
-  <strong>Changqian Yu</strong><sup>2</sup>,&nbsp;
+  <strong>Kai Wu</strong><sup>2</sup>,&nbsp;
   <strong>Lianwen Jin</strong><sup>1*</sup><br/>
   <sup>1</sup>South China University of Technology &nbsp;&nbsp;&nbsp;
   <sup>2</sup>Kolors Team, KlingAI Research<br/>
@@ -48,7 +48,7 @@ If you find **RealHDR**, **RealDeg-11K**, or **RealHDR-Bench** useful for your r
 ```bibtex
 @inproceedings{he2027realhdr,
   title     = {{RealHDR}: AIGC-Synthesized Realistic Degradations and Radical-Aware DiTs for Color Historical Document Restoration},
-  author    = {He, Huiguo and Ji, Ruixiang and Zhang, Jiantao and Da, Cheng and Yu, Changqian and Jin, Lianwen},
+  author    = {He, Huiguo and Ji, Ruixiang and Zhang, Jiantao and Da, Cheng and Wu, Kai and Jin, Lianwen},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},
   year      = {2027}
 }
