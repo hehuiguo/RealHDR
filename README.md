@@ -46,7 +46,7 @@
 If you find **RealHDR**, **RealDeg-11K**, or **RealHDR-Bench** useful for your research, please consider citing our paper:
 
 ```bibtex
-@inproceedings{he2027realhdr,
+@inproceedings{realhdr,
   title     = {{RealHDR}: AIGC-Synthesized Realistic Degradations and Radical-Aware DiTs for Color Historical Document Restoration},
   author    = {He, Huiguo and Ji, Ruixiang and Zhang, Jiantao and Da, Cheng and Wu, Kai and Jin, Lianwen},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},
