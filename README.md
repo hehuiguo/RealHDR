@@ -1,23 +1,26 @@
-<h1 align="center">RealHDR: AIGC-Synthesized Realistic Degradations and Radical-Aware DiTs for Color Historical Document Restoration</h1>
+<img src="assets/logo.png" align="left" width="165" alt="RealHDR Logo" />
 
-<p align="center">
+<h3>RealHDR: AIGC-Synthesized Realistic Degradations and Radical-Aware DiTs for Color Historical Document Restoration</h3>
+
+<p>
   <strong>Huiguo He</strong><sup>1</sup>,&nbsp;
   <strong>Ruixiang Ji</strong><sup>1</sup>,&nbsp;
   <strong>Jiantao Zhang</strong><sup>1</sup>,&nbsp;
   <strong>Cheng Da</strong><sup>2</sup>,&nbsp;
   <strong>Kai Wu</strong><sup>2</sup>,&nbsp;
   <strong>Lianwen Jin</strong><sup>1*</sup><br/>
-  <sup>1</sup>South China University of Technology &nbsp;&nbsp;&nbsp;
-  <sup>2</sup>Kolors Team, KlingAI Research<br/>
-  <sup>*</sup>Corresponding author
+  <sup>1</sup>South China University of Technology &nbsp;&middot;&nbsp;
+  <sup>2</sup>Kolors Team, KlingAI Research
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Venue-AAAI%202027-0052cc?style=for-the-badge" alt="AAAI 2027"/>
-  <a href="https://arxiv.org/abs/2612.17201"><img src="https://img.shields.io/badge/arXiv-2612.17201-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv 2612.17201"/></a>
-  <img src="https://img.shields.io/badge/Dataset-Coming%20Soon-ff9d00?style=for-the-badge&logo=huggingface&logoColor=white" alt="Dataset Coming Soon"/>
-  <img src="https://img.shields.io/badge/Checkpoints-Coming%20Soon-2ea44f?style=for-the-badge" alt="Checkpoints Coming Soon"/>
+<p>
+  <img src="https://img.shields.io/badge/Venue-AAAI%202027-1E40AF?style=for-the-badge" height="22" alt="AAAI 2027"/>&nbsp;&nbsp;&nbsp;
+  <a href="https://arxiv.org/abs/2612.17201"><img src="https://img.shields.io/badge/arXiv-2612.17201-B91C1C?style=for-the-badge&logo=arxiv&logoColor=white" height="22" alt="arXiv 2612.17201"/></a>&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Dataset-Soon-D97706?style=for-the-badge&logo=huggingface&logoColor=white" height="22" alt="Dataset Soon"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Checkpoints-Soon-0F766E?style=for-the-badge&logo=github&logoColor=white" height="22" alt="Checkpoints Soon"/>
 </p>
+
+---
 
 <p align="center">
   <img src="assets/teaser.png" width="100%" alt="Overview of RealHDR"/>
