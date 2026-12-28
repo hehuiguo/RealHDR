@@ -16,8 +16,8 @@
 <p>
   <img src="https://img.shields.io/badge/Venue-AAAI%202027-1E40AF?style=for-the-badge" height="22" alt="AAAI 2027"/>&nbsp;&nbsp;&nbsp;
   <a href="https://arxiv.org/abs/2612.17201"><img src="https://img.shields.io/badge/arXiv-2612.17201-B91C1C?style=for-the-badge&logo=arxiv&logoColor=white" height="22" alt="arXiv 2612.17201"/></a>&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Dataset-Soon-D97706?style=for-the-badge&logo=huggingface&logoColor=white" height="22" alt="Dataset Soon"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Checkpoints-Soon-0F766E?style=for-the-badge&logo=github&logoColor=white" height="22" alt="Checkpoints Soon"/>
+  <a href="https://huggingface.co/datasets/xiang2020/RealHDR-Dataset"><img src="https://img.shields.io/badge/Dataset-Available-F59E0B?style=for-the-badge&logo=huggingface&logoColor=white" height="22" alt="Dataset available"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://huggingface.co/xiang2020/RealHDR-model"><img src="https://img.shields.io/badge/Model-Available-0F766E?style=for-the-badge&logo=huggingface&logoColor=white" height="22" alt="Model available"/></a>
 </p>
 
 ---
@@ -33,16 +33,29 @@
 ---
 
 > [!NOTE]
-> **Release in Progress:** This is the official repository for **RealHDR** (accepted to **AAAI 2027**). We are currently organizing and verifying the inference/training code, pretrained checkpoints, and datasets (**RealDeg-11K** and **RealHDR-Bench**) for public release. Feel free to **Star** or **Watch** this repository for updates!
+> **Public release:** The official RealHDR dataset and the released model package are now available through Hugging Face. The model repository uses an automatic access form. Please read and accept its English research-use terms before downloading.
 
-## 🚀 Release Plan
+## 🔗 Project Resources
 
-- [x] **Paper**: Release the [arXiv preprint](https://arxiv.org/abs/2612.17201) (extended version with full supplementary material).
-- [ ] **Inference & Checkpoints**: Release inference code and pretrained **RealHDR** (`RA-DiT` + `SARE`) checkpoints.
-- [ ] **Datasets & Benchmark**: Release **RealDeg-11K** (11,046 training + 1,000 synthetic test pairs) and **RealHDR-Bench** (340 genuinely damaged real-world crops).
-- [ ] **Data Pipeline**: Release **AIGC-RDS** degradation synthesis, quality filtering, ODA, and DPCC scripts.
-- [ ] **Training**: Release training code and configuration recipes.
-- [ ] **Evaluation**: Release evaluation scripts and metrics (FID / KID / ACC).
+- **Paper:** [RealHDR on arXiv](https://arxiv.org/abs/2612.17201)
+- **Dataset:** [xiang2020/RealHDR-Dataset](https://huggingface.co/datasets/xiang2020/RealHDR-Dataset)
+- **Model:** [xiang2020/RealHDR-model](https://huggingface.co/xiang2020/RealHDR-model)
+- **Copyright notice:** [COPYRIGHT.md](COPYRIGHT.md)
+
+## 🚀 Release Status
+
+- [x] **Paper:** Release the [arXiv preprint](https://arxiv.org/abs/2612.17201) with supplementary material.
+- [x] **Datasets and benchmark:** Release the training, test, and benchmark directories through [RealHDR-Dataset](https://huggingface.co/datasets/xiang2020/RealHDR-Dataset).
+- [x] **Inference checkpoint:** Release the model package through the gated [RealHDR-model](https://huggingface.co/xiang2020/RealHDR-model) repository.
+- [ ] **Data pipeline:** Release AIGC-RDS degradation synthesis, quality filtering, ODA, and DPCC scripts.
+- [ ] **Training:** Release training code and configuration recipes.
+- [ ] **Evaluation:** Release evaluation scripts and metrics.
+
+## © Copyright and Use
+
+RealHDR project materials, including the dataset, annotations, masks, model weights, configuration files, and release documentation, are protected by the RealHDR project authors and other applicable rights holders. This GitHub page does not place those materials in the public domain or grant a blanket license.
+
+The dataset and model have separate English research-use terms on Hugging Face. Use and redistribution must follow the [dataset terms](https://huggingface.co/datasets/xiang2020/RealHDR-Dataset/blob/main/LICENSE.md), the [model terms](https://huggingface.co/xiang2020/RealHDR-model/blob/main/LICENSE.md), and all applicable third-party licenses. FLUX.1-dev, CCR-CLIP, HisDoc1B, M5HisDoc, and MTHv2 retain their own licenses and source-specific conditions.
 
 ## 📝 Citation
 
